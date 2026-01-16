@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=维克日记
+Exec="/opt/vic-diary/vic-diary" %U
+Terminal=false
+Type=Application
+Icon=vic-diary
+StartupWMClass=维克日记
+Comment=An elegant diary supported markdown
+MimeType=x-scheme-handler/vic-diary;
+Categories=Utility;

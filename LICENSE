@@ -1,0 +1,143 @@
+MIT License
+
+Copyright (c) 2024 stevobm (原软件作者)
+Copyright (c) 2026 yyt (SMLYFM) <yytcjx@gmail.com> (RPM 打包)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+## 特别声明 (Special Notice)
+
+### 中文 (Chinese)
+
+本 RPM 打包项目**仅供个人学习研究使用**，严格遵循原软件 vic-diary 的 MIT 许可证。
+
+**打包说明**:
+- 本项目对原软件进行了格式转换（.deb → .rpm）和路径适配，未修改任何功能代码
+- 所有修改仅限于：
+  1. 文件路径调整（`/opt/维克日记/` → `/opt/vic-diary/`）
+  2. 桌面文件路径引用更新
+  3. 依赖包名映射（Debian → Fedora）
+  4. 包格式转换
+
+**使用限制**:
+- ✅ 允许：个人学习、研究、测试
+- ✅ 允许：在遵循 MIT 许可证前提下的非商业使用
+- ⚠️ 商业用途：请直接联系原作者 stevobm 获取授权
+- ❌ 禁止：移除或修改原作者版权声明
+- ❌ 禁止：以任何形式声称本打包版本为原创软件
+
+**免责声明**:
+- 本 RPM 包按"原样"提供，不提供任何明示或暗示的担保
+- 打包者不对使用本软件造成的任何损失或损害承担责任
+- 使用者应自行承担使用本软件的风险
+
+### English
+
+This RPM packaging project is **FOR PERSONAL LEARNING AND RESEARCH ONLY**, and strictly follows the MIT License of the original vic-diary software.
+
+**Packaging Notice**:
+- This project converted the original software format (.deb → .rpm) and adapted paths, without modifying any functional code
+- All modifications are limited to:
+  1. File path adjustments (`/opt/维克日记/` → `/opt/vic-diary/`)
+  2. Desktop file path reference updates
+  3. Dependency package name mapping (Debian → Fedora)
+  4. Package format conversion
+
+**Usage Restrictions**:
+- ✅ Allowed: Personal learning, research, testing
+- ✅ Allowed: Non-commercial use under MIT License terms
+- ⚠️ Commercial Use: Please contact the original author stevobm for authorization
+- ❌ Prohibited: Removing or modifying the original author's copyright notice
+- ❌ Prohibited: Claiming this packaged version as original software
+
+**Disclaimer**:
+- This RPM package is provided "AS IS" without any express or implied warranties
+- The packager assumes no liability for any loss or damage caused by using this software
+- Users assume all risks associated with using this software
+
+---
+
+## 原软件许可证 (Original Software License)
+
+vic-diary 原软件采用 MIT License，完整许可证文本如下：
+
+```
+MIT License
+
+Copyright (c) 2024 stevobm
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+原始许可证文件位置：
+- GitHub: https://github.com/vo-soft/vic-diary-releases/blob/main/LICENSE
+- 本地安装后: `/opt/vic-diary/LICENSE.electron.txt` (Electron 框架许可证)
+
+---
+
+## 第三方组件许可证 (Third-Party Component Licenses)
+
+vic-diary 包含的第三方组件：
+
+### Electron Framework
+- **许可证**: MIT License
+- **版权所有**: Electron contributors, GitHub Inc. (2013-2020)
+- **位置**: `/opt/vic-diary/LICENSE.electron.txt`
+
+### Chromium
+- **许可证**: BSD-style licenses
+- **详细信息**: `/opt/vic-diary/LICENSES.chromium.html`
+
+---
+
+## 联系方式 (Contact)
+
+### 原软件作者 (Original Author)
+- **姓名**: stevobm
+- **项目**: vic-diary
+- **官网**: https://vic-diary.netlify.app/
+- **GitHub**: https://github.com/vo-soft/vic-diary-releases
+
+### RPM 打包者 (RPM Packager)
+- **姓名**: yyt (SMLYFM)
+- **邮箱**: yytcjx@gmail.com
+- **Git**: SMLYFM <yytcjx@gmail.com>
+- **说明**: 本人仅负责 Fedora RPM 打包，软件功能问题请联系原作者
+
+---
+
+最后更新日期 (Last Updated): 2026-01-16

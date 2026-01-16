@@ -1,0 +1,17 @@
+# 忽略打包生成的二进制安装包
+*.rpm
+*.deb
+
+# 构建过程中的临时目录
+# vic-diary-extracted/
+# vic-diary-rpm-build/
+# vic-diary-releases/
+
+vic-diary-extracted/opt/维克日记/vic-diary
+vic-diary-rpm-build/vic-diary-extracted-fixed/opt/vic-diary/vic-diary
+
+# 忽略生成的 HTML (只保留 .md 源文件)
+# README.html
+
+# 系统产生的垃圾文件 (Mac/Linux)
+.DS_Store
